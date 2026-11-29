@@ -1,11 +1,11 @@
 {
-  "versionCode": 11620,
-  "versionName": "0.2.19",
+  "versionCode": 11621,
+  "versionName": "0.2.20",
   "packageName": "sa.tahdiripro.mobile.litepilot",
-  "apkUrl": "https://github.com/awad299/tahdiri-pro-android-updates/releases/download/v11620/TahdiriPro-Android-0.2.19-v11620.apk",
-  "sha256": "e544b44160a3289ed0e1d45e0e8e8ccb2cbc2c7067afd7484346686f3724e5e1",
+  "apkUrl": "https://github.com/awad299/tahdiri-pro-android-updates/releases/download/v11621/TahdiriPro-Android-0.2.20-v11621.apk",
+  "sha256": "57eb39d0eb33332afa21ae082d3fd8fb7fe60afef00c6522bd593fa0ce37ec29",
   "signerSha256": "0b204fddd59ce9f9dd563d68e4188173c316be2e110c8823a57977a7401c4896",
   "status": "stable",
   "securityChannel": "secure-v2",
-  "notes": "إصلاح حفظ كشف الدرجات CSV وPDF ونسخ الفصل JSON عبر نافذة حفظ أندرويد، دون تعديل سجلات مدرستي."
+  "notes": "نقل الاتصال إلى Cloudflare مع الحفاظ على توقيع أندرويد الأصلي."
 }
