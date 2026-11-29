@@ -1,9 +1,9 @@
 {
-  "versionCode": 12013,
-  "versionName": "0.1.33",
-  "exeUrl": "https://github.com/awad299/tahdiri-pro-android-updates/releases/download/v12013/TahdiriPro-Windows-0.1.33-Secure.exe",
-  "sha256": "f853080f02e9bf32ccaa21650087ad4eed8400755e5aac49404f2be68f2aae1a",
+  "versionCode": 12014,
+  "versionName": "0.1.34",
+  "exeUrl": "https://github.com/awad299/tahdiri-pro-android-updates/releases/download/v12014/TahdiriPro-Windows-0.1.34-Secure.exe",
+  "sha256": "0805d293f0e2c6334f56f23a9707f922108e5385dcd7c6265da8db268fc838ce",
   "status": "stable",
   "securityChannel": "secure-v2",
-  "notes": "تحسين استئناف التحميل عند انقطاع الشبكة، وتحديث النسخة الاحتياطية المضمّنة إلى واجهة 0.1.43 دون إعادة تثبيت يدوية."
+  "notes": "نقل الاتصال إلى Cloudflare مع الحفاظ على التحديثات الموقعة وقواعد الترخيص."
 }
